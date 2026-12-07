@@ -1,7 +1,7 @@
 # Pinned to an immutable digest so rebuilds don't drift. Bumped by
 # Dependabot's docker ecosystem (or manually) — tag stays as a comment for
 # human reference. Tag: python:3.13.13-slim
-FROM python:3.15-slim@sha256:65a65fc7b30b06cb6df4930fd4650697cb23f4c2698ab81fc87e4b031bc36928
+FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 
 # OCI image metadata. Source labels let GHCR auto-link the image to the repo.
 LABEL org.opencontainers.image.source="https://github.com/k8s-scaling-advisor/k8s-scaling-advisor" \
