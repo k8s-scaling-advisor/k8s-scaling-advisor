@@ -247,7 +247,7 @@ jobs:
 
       - name: Upload Grype scan (slim)
         if: always() && steps.scan-slim.outputs.sarif != ''
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934  # v3
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3  # v3
         with:
           sarif_file: ${{ steps.scan-slim.outputs.sarif }}
           category: grype-container-slim
@@ -310,7 +310,7 @@ jobs:
 
       - name: Upload Grype scan (full)
         if: always() && steps.scan-full.outputs.sarif != ''
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934  # v3
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3  # v3
         with:
           sarif_file: ${{ steps.scan-full.outputs.sarif }}
           category: grype-container-full
@@ -597,7 +597,7 @@ jobs:
           path: ./release-assets
 
       - name: Publish Release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60  # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5  # v3.0.6
         with:
           tag_name: ${{ steps.notes.outputs.tag }}
           name: ${{ steps.notes.outputs.tag }}
